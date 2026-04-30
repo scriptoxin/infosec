@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>lab07 unified security report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+    th { background: #f3f4f6; text-align: left; }
+    code { background: #f3f4f6; padding: 2px 4px; }
+  </style>
+</head>
+<body>
+  <h1>lab07 unified security report</h1>
+  <p>Generated at <code>2026-04-30T15:45:05</code>.</p>
+  <h2>Summary</h2>
+  <table><tbody><tr><td>Semgrep SAST findings</td><td>0</td></tr>
+<tr><td>Semgrep scan errors</td><td>0</td></tr>
+<tr><td>Checkov failed checks</td><td>0</td></tr>
+<tr><td>Dependency-Check dependencies</td><td>11</td></tr>
+<tr><td>pip-audit vulnerable findings</td><td>100</td></tr></tbody></table>
+  <h2>Findings</h2>
+  <table>
+    <thead><tr><th>Tool</th><th>ID</th><th>Severity</th><th>Target</th><th>Description</th></tr></thead>
+    <tbody><tr><td>pip-audit</td><td>PYSEC-2023-62</td><td>UNKNOWN</td><td>flask 2.0.1</td><td>GHSA-m2qf-hxjv-5gpq, CVE-2023-30861</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2022-203</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>CVE-2022-29361</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-57</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-px8h-6qxv-m22q, CVE-2023-23934</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-58</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-xg9f-g7g7-2323, CVE-2023-25577</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-58</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-xg9f-g7g7-2323, CVE-2023-25577</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-57</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-px8h-6qxv-m22q, CVE-2023-23934</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-221</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>CVE-2023-46136, GHSA-hrfv-mqp8-q5rw</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-221</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>CVE-2023-46136, GHSA-hrfv-mqp8-q5rw</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-34069</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-2g68-c3qc-8985</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-49766</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-f9vj-2wh5-fj8j</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-49767</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-q34m-jh98-gwm2</td></tr>
+<tr><td>pip-audit</td><td>CVE-2025-66221</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-hgf8-39gv-g3f2</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-21860</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-87hc-h4r5-73f7</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-27199</td><td>UNKNOWN</td><td>werkzeug 2.0.3</td><td>GHSA-29vq-49wr-vm6x</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-22195</td><td>UNKNOWN</td><td>jinja2 3.0.1</td><td>GHSA-h5c8-rqwp-cp95</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-34064</td><td>UNKNOWN</td><td>jinja2 3.0.1</td><td>GHSA-h75v-3vvj-5mfj</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-56326</td><td>UNKNOWN</td><td>jinja2 3.0.1</td><td>GHSA-q2x7-8rv6-6q7h</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-56201</td><td>UNKNOWN</td><td>jinja2 3.0.1</td><td>GHSA-gmj6-6f8f-6699</td></tr>
+<tr><td>pip-audit</td><td>CVE-2025-27516</td><td>UNKNOWN</td><td>jinja2 3.0.1</td><td>GHSA-cpwx-vrp4-4pq7</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-1135</td><td>UNKNOWN</td><td>gunicorn 20.1.0</td><td>GHSA-w3h3-4rj7-4ph4</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-6827</td><td>UNKNOWN</td><td>gunicorn 20.1.0</td><td>GHSA-hc5x-x2vx-497g</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2018-28</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>CVE-2018-18074, GHSA-x84v-xcm2-53pg</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-74</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>CVE-2023-32681, GHSA-j8r2-6x86-q33q</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-74</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>CVE-2023-32681, GHSA-j8r2-6x86-q33q</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-35195</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>GHSA-9wx4-h78v-vm56</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-47081</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>GHSA-9hjg-9r4m-mvj7</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-25645</td><td>UNKNOWN</td><td>requests 2.19.1</td><td>GHSA-gc5v-m9x4-r6x2</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-108</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>CVE-2021-33503, GHSA-q2q7-5pp4-w6pg</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-133</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>CVE-2019-11324, GHSA-mh33-7rrq-662w</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-132</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-r64q-w8jr-g9qp, CVE-2019-11236</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2020-148</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>CVE-2020-26137, GHSA-wqvq-5m8c-6g24</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-192</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>CVE-2023-43804, GHSA-v845-jxx5-vc9f</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-192</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>CVE-2023-43804, GHSA-v845-jxx5-vc9f</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-212</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-g4mx-q9vg-27p4, CVE-2023-45803</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-207</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-gwvm-45gx-3cf8, CVE-2018-25091</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-212</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-g4mx-q9vg-27p4, CVE-2023-45803</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-37891</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-34jh-p97f-mpxf</td></tr>
+<tr><td>pip-audit</td><td>CVE-2025-50181</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-pq67-6m6q-mj2v</td></tr>
+<tr><td>pip-audit</td><td>CVE-2025-66471</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-2xpw-w6gg-jr37</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-21441</td><td>UNKNOWN</td><td>urllib3 1.23</td><td>GHSA-38jv-5279-wg99</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2024-60</td><td>UNKNOWN</td><td>idna 2.7</td><td>CVE-2024-3651, GHSA-jjg7-2v4v-x38h</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2024-60</td><td>UNKNOWN</td><td>idna 2.7</td><td>CVE-2024-3651</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-142</td><td>UNKNOWN</td><td>pyyaml 5.3.1</td><td>CVE-2020-14343, GHSA-8q59-q68h-6hv4</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-142</td><td>UNKNOWN</td><td>pyyaml 5.3.1</td><td>CVE-2020-14343, GHSA-8q59-q68h-6hv4</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2022-202</td><td>UNKNOWN</td><td>pyjwt 1.7.1</td><td>GHSA-ffqj-6fqr-9h24, CVE-2022-29217</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-32597</td><td>UNKNOWN</td><td>pyjwt 1.7.1</td><td>GHSA-752w-5fwx-jx9f</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-62</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-hggm-jpg3-v476, CVE-2020-25659</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-63</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-rhm9-p9w5-fwm7, CVE-2020-36242</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-11</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-w7pp-m8wf-vj6r, CVE-2023-23931</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-254</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>CVE-2023-49083, GHSA-jfhm-5ghh-2f97</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-254</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>CVE-2023-49083, GHSA-jfhm-5ghh-2f97</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-11</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-w7pp-m8wf-vj6r, CVE-2023-23931</td></tr>
+<tr><td>pip-audit</td><td>CVE-2023-0286</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-x4qr-2fvf-3mr5, RUSTSEC-2023-0006</td></tr>
+<tr><td>pip-audit</td><td>GHSA-5cpq-8wj7-hf2v</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>pyca/cryptography&#x27;s wheels include a statically linked copy of OpenSSL. The versions of OpenSSL included in cryptography</td></tr>
+<tr><td>pip-audit</td><td>GHSA-jm77-qphf-c4w8</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>pyca/cryptography&#x27;s wheels include a statically linked copy of OpenSSL. The versions of OpenSSL included in cryptography</td></tr>
+<tr><td>pip-audit</td><td>CVE-2023-50782</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-3ww4-gg4f-jr7f</td></tr>
+<tr><td>pip-audit</td><td>GHSA-v8gr-m533-ghj9</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>pyca/cryptography&#x27;s wheels include a statically linked copy of OpenSSL. The versions of OpenSSL included in cryptography</td></tr>
+<tr><td>pip-audit</td><td>CVE-2024-0727</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-9v9h-cgj8-h64p</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-26007</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-r6ph-v2qm-q3c2</td></tr>
+<tr><td>pip-audit</td><td>CVE-2026-34073</td><td>UNKNOWN</td><td>cryptography 3.2</td><td>GHSA-m959-cc7f-wv43</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2022-42986</td><td>UNKNOWN</td><td>certifi 2018.4.16</td><td>GHSA-43fp-rhv2-5gv8, CVE-2022-23491</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-135</td><td>UNKNOWN</td><td>certifi 2018.4.16</td><td>CVE-2023-37920, GHSA-xqr8-7jwr-rhp7</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2023-135</td><td>UNKNOWN</td><td>certifi 2018.4.16</td><td>CVE-2023-37920, GHSA-xqr8-7jwr-rhp7</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-13</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2019-14234, GHSA-6r97-cj55-9hrq</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-9</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-fvgf-6h6h-3322, CVE-2021-3281</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-14</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-v9qg-3j8p-r63v, CVE-2019-14235</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-16</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-vfq6-hq5r-27r6, CVE-2019-19844</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-12</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2019-14233, GHSA-h5jv-4p7w-64jg</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2020-33</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-m6gj-h9gm-gw44, CVE-2020-24583</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-8</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-qm57-vhq3-3fwf, CVE-2021-32052</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2020-31</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-wpjr-j57x-wxfw, CVE-2020-13254</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2022-2</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2021-45116, GHSA-8c5j-9r9f-c6w8</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2020-36</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2020-9402, GHSA-3gh2-xw74-jmcw</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-98</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2021-33203, GHSA-68w8-qjq3-2gfm</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-10</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-6c7v-2f49-8h26, CVE-2019-12781</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2019-11</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-c4qh-4vgv-qc6g, CVE-2019-14232</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-7</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-rxjp-mfm9-w4wr, CVE-2021-31542</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-6</td><td>UNKNOWN</td><td>django 2.2</td><td>GHSA-xgxc-v2qg-chmh, CVE-2021-28658</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-439</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2021-44420, GHSA-v6rh-hp5x-86rv</td></tr>
+<tr><td>pip-audit</td><td>PYSEC-2021-99</td><td>UNKNOWN</td><td>django 2.2</td><td>CVE-2021-33571, GHSA-p99v-5w3c-jqq9</td></tr></tbody>
+  </table>
+</body>
+</html>

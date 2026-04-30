@@ -1,0 +1,48 @@
+app:
+  name: "lab07-vulnerable-app"
+  environment: "production"
+  debug: false
+  verbose_logging: false
+
+server:
+  host: "127.0.0.1"
+  port: 8080
+  enable_metrics: true
+  allow_origin: "https://example.com"
+
+database:
+  engine: "sqlite"
+  host: "localhost"
+  port: 5432
+  name: "app_db"
+  credentials_source: "environment"
+  pool_size: 20
+  debug_queries: false
+
+security:
+  allow_registration: true
+  default_admin_source: "environment"
+  jwt_secret_source: "environment"
+  jwt_algorithm: "HS256"
+  enable_csrf_protection: true
+  enable_rate_limit: true
+  allow_insecure_cookies: false
+  session_cookie_secure: true
+  session_cookie_httponly: true
+
+logging:
+  level: "INFO"
+  log_sql: false
+  log_sensitive: false
+  log_file: "app-debug.log"
+
+features:
+  enable_experimental_api: false
+  enable_unsafe_eval: false
+  enable_remote_shell: false
+
+integrations:
+  debug_webhook_url: "https://example.com/debug-hook"
+  enable_unsafe_webhooks: false
+  trusted_proxies:
+    - "127.0.0.1/32"
