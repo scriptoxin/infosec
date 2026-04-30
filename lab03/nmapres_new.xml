@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/local/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Thu Apr 30 11:18:24 2026 as: nmap -sV -p 22,80,443,8080 -&#45;script vuln -oN nmapres_new.txt -oX nmapres_new.xml localhost -->
+<nmaprun scanner="nmap" args="nmap -sV -p 22,80,443,8080 -&#45;script vuln -oN nmapres_new.txt -oX nmapres_new.xml localhost" start="1777537104" startstr="Thu Apr 30 11:18:24 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="4" services="22,80,443,8080"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1777537114" endtime="1777537114"><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="closed" reason="conn-refused" reason_ttl="0"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="closed" reason="conn-refused" reason_ttl="0"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="closed" reason="conn-refused" reason_ttl="0"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="closed" reason="conn-refused" reason_ttl="0"/><service name="http-proxy" method="table" conf="3"/></port>
+</ports>
+<times srtt="106" rttvar="1626" to="100000"/>
+</host>
+<runstats><finished time="1777537114" timestr="Thu Apr 30 11:18:34 2026" summary="Nmap done at Thu Apr 30 11:18:34 2026; 1 IP address (1 host up) scanned in 10.37 seconds" elapsed="10.37" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

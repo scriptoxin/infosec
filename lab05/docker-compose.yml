@@ -1,0 +1,22 @@
+networks:
+  app_net:
+    name: lab05-app-net
+
+services:
+  server:
+    build: ./server
+    container_name: lab05-server
+    ports:
+      - "8000:8000"
+    networks:
+      - app_net
+    command: python app.py
+
+  client:
+    build: ./client
+    container_name: lab05-client
+    depends_on:
+      - server
+    networks:
+      - app_net
+    command: python client.py
